@@ -1,0 +1,8 @@
+{
+  "name": "CableDry RH correction",
+  "short_name": "CableDry RH",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A84FF",
+  "theme_color": "#0A84FF"
+}
